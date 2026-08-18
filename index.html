@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Photo Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Interactive Photo Gallery</h1>
+        <p>Move your mouse or use the keyboard to explore the images.</p>
+    </header>
+
+    <main id="main">
+
+        <div id="image">
+            Hover over or focus on an image to display it here.
+        </div>
+
+        <div class="gallery">
+
+            <img
+                src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800"
+                alt="Mountain landscape beside a lake"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()"
+                onfocus="upDate(this)"
+                onblur="unDo()"
+            >
+
+            <img
+                src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800"
+                alt="Beautiful beach with blue ocean water"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()"
+                onfocus="upDate(this)"
+                onblur="unDo()"
+            >
+
+            <img
+                src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800"
+                alt="Green mountain landscape with a small lake"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()"
+                onfocus="upDate(this)"
+                onblur="unDo()"
+            >
+
+            <img
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+                alt="Forest trees surrounding a mountain road"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()"
+                onfocus="upDate(this)"
+                onblur="unDo()"
+            >
+
+            <img
+                src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800"
+                alt="Sunlight shining through green forest trees"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()"
+                onfocus="upDate(this)"
+                onblur="unDo()"
+            >
+
+            <img
+                src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800"
+                alt="Snowy mountains reflected in a blue lake"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()"
+                onfocus="upDate(this)"
+                onblur="unDo()"
+            >
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Interactive Photo Gallery - Accessible with mouse and keyboard</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
